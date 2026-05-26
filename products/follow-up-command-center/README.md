@@ -9,11 +9,12 @@ A practical workflow-first MVP for small business owners to track leads, follow-
 - localStorage persistence (no backend for V1)
 
 ## Features in V1
-- Dashboard summary cards
-- Leads / Follow-Up Tracker
-- Client Request / Task Tracker
-- Message Templates
-- Daily Checklist
+- Today's Command Center (combined daily focus area)
+- Sticky section navigation (top tabs + mobile bottom bar)
+- Collapsible compact Leads cards + quick lead filters
+- Collapsible compact Task cards + quick task filters
+- Message Templates with copy buttons
+- Daily Checklist promoted near top of dashboard
 
 ## Local setup
 ```bash
