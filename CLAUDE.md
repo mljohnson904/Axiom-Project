@@ -54,7 +54,7 @@ Done:
 Owner's open to-dos (ask about these early, then drop the subject once each one is done):
 - [x] Merge PR #27 (adds all of the above)
 - [ ] Rename the repo to `second-mission`
-- [ ] Vercel: disconnect the old `axiom-follow-up-command-center` project (its builds fail now that the app is in the archive), or change its Root Directory to `archive/axiom/follow-up-command-center`
+- [x] Vercel: disconnect the old `axiom-follow-up-command-center` project (its builds fail now that the app is in the archive), or change its Root Directory to `archive/axiom/follow-up-command-center`
 - [x] Connect the personal Google account (Gmail, Drive, Docs, Slides) to Claude
 - [ ] Look up the district's outside employment and intellectual property policy
 - [ ] Create the TpT seller account "Second Mission" (the free plan is fine)
