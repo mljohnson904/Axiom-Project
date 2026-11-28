@@ -1,25 +1,22 @@
-# Axiom Project Workspace
+# Second Mission
 
-This repository contains planning docs and project workstreams for multiple Axiom initiatives.
+Personal finance teaching resources from a veteran turned teacher and coach, sold as ready-to-teach digital units for high school teachers. Built and run with an AI team. The owner reviews and approves.
 
-## Projects
-- `projects/prospect-builder.md`
-- `projects/client-intake.md`
-- `projects/operations.md`
-- `projects/ai-systems-audit.md`
-- `projects/axiom-site.md`
+## Start here
 
-## New Isolated App Workspace
-To avoid interfering with Prospect Builder and other workstreams, the **Axiom Follow-Up Command Center** app now lives in its own isolated project folder:
+- [6-month operating plan](products/second-mission/PLAN.md): goals, weekly rhythm, setup checklist, unit roadmap
+- [Unit 1: Paychecks & Taxes](products/second-mission/unit-01-paychecks-taxes/OUTLINE.md): first product, in progress
+- [Unit 4: Budgeting](products/second-mission/unit-04-budgeting/OUTLINE.md): outlined
 
-- `products/follow-up-command-center/`
+## Layout
 
-Run it from that folder:
+| Folder | What's in it |
+|---|---|
+| `products/second-mission/` | Plan and one folder per product unit |
+| `archive/axiom/` | Earlier Axiom AI Systems project (shelved): docs, prospect builder, Follow-Up Command Center app |
 
-```bash
-cd products/follow-up-command-center
-npm install
-npm run dev
-```
+## Rules
 
-Then open `http://localhost:3000`.
+1. No new tools or apps until a product sells.
+2. Ship one product per week.
+3. Business runs on personal accounts and devices only, never district accounts, time, or equipment.
