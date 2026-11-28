@@ -16,7 +16,7 @@ Second Mission · High School Personal Finance · Unit 1
 | Slides, Days 1–5 | 7–14 slides a day, with discussion prompts | Every day |
 | Guided Notes | Fill-in notes that follow the slides | Every day |
 | Guided Notes, Modified | Same content, word bank, fewer blanks, worked examples | Students who need support |
-| Practice Forms | Pay stubs, an error pay stub, a military LES, W-4 practice, W-2s, simplified 1040 | Days 2–4 |
+| Practice Forms | Pay stubs, an error pay stub, W-4 practice, W-2s, simplified 1040, optional military LES extension | Days 2–4 |
 | Warm-ups & Exit Tickets | One of each per day | Every day |
 | Project: First Real Paycheck | Job offer → W-4 → pay stub → W-2 → tax return | Days 1–5 (finished Day 5) |
 | Quiz (Versions A and B) | 20 questions, answer keys | Day 5 |
@@ -72,7 +72,7 @@ Federal withholding amounts on the practice pay stubs were estimated with the IR
 | Day | Topic | Slides | Students do | Project step |
 |---|---|---|---|---|
 | 1 | Gross vs. net pay | Day 1 | Calculate hourly, overtime and salary gross pay; predict take-home vs. actual | Part 1: choose a job offer, calculate gross pay |
-| 2 | Reading a pay stub | Day 2 | Decode Pay Stubs A–C; find the 4 errors on Stub D; compare a military LES | Part 2: decode your first pay stub |
+| 2 | Reading a pay stub | Day 2 | Decode Pay Stubs A–C; find the 4 errors on Stub D; optional: compare a military LES | Part 2: decode your first pay stub |
 | 3 | The W-4 and withholding | Day 3 | Fill out W-4s for 3 life situations; the two-jobs surprise | Part 3: fill out your W-4 |
 | 4 | W-2s and filing a simple return | Day 4 | Complete a simplified 1040 from a W-2 | Part 4: file your return |
 | 5 | Wrap-up and quiz | Day 5 | Finish project, gallery walk, quiz | Part 5: reflection; turn in |
@@ -109,7 +109,7 @@ Federal withholding amounts on the practice pay stubs were estimated with the IR
 2. **Slides through "Pre-tax deductions" (15 min):** walk through Pay Stub A together, line by line.
 3. **Partner practice (15 min):** Pay Stubs B and C, questions on the Practice Forms.
 4. **Pay Stub Detective (10 min):** Stub D has 4 errors. Pairs race to find them.
-5. **Military vs. civilian (5–10 min):** the two military slides and the simplified LES. Ask: "Which part of the service member's pay isn't taxed? Why does that matter when comparing a military and civilian job offer?"
+5. **Optional extension, military pay (5–10 min):** the two slides marked Optional and the LES extension at the end of the Practice Forms. Skip it if it does not fit your class; nothing later in the unit or on the quiz depends on it. Ask: "Which part of the service member's pay isn't taxed? Why does that matter when comparing a military and civilian job offer?"
 6. **Exit ticket.**
 
 **Teaching tip:** Students always ask "what's YTD?" It's year-to-date: everything since January 1. Each new stub adds this period to last period's YTD, so YTD can never be smaller than the current period.
@@ -120,7 +120,7 @@ Federal withholding amounts on the practice pay stubs were estimated with the IR
 
 1. **Warm-up.**
 2. **Slides through "The 5 steps of the W-4" (15 min):** what the W-4 does; Steps 1–5. Show students where to get the current form: **irs.gov/w4**.
-3. **W-4 practice (20 min):** three situations (Practice Forms, Section 6). You can use the official W-4 (print from irs.gov — IRS forms are free to copy) or the W-4 Practice Worksheet included here.
+3. **W-4 practice (20 min):** three situations (Practice Forms, Section 5). You can use the official W-4 (print from irs.gov — IRS forms are free to copy) or the W-4 Practice Worksheet included here.
 4. **The two-jobs surprise (10 min):** slides "The two-jobs surprise" and "How Step 2 fixes it." Sam has two jobs and skipped Step 2. Each employer withholds as if it's Sam's only job. Sam owes $2,040 at tax time.
 5. **Project Part 3.**
 6. **Exit ticket.**
@@ -197,7 +197,7 @@ Federal withholding amounts on the practice pay stubs were estimated with the IR
 3. **Net pay is wrong.** Correct net: $598.00 − $37.08 − $8.67 − $0.00 − $17.94 = **$534.31**. The stub shows $543.31.
 4. **YTD Medicare ($8.00) is smaller than this period's Medicare ($8.67).** Year-to-date can never be less than the current period.
 
-## Military LES vs. civilian stub (E-4)
+## Optional extension: Military LES (E-4)
 
 | Item | Answer |
 |---|---|
@@ -268,13 +268,13 @@ Quiz answer keys are in the Quiz file.
 | | 3 | $783.60, about 33% |
 | | 4 | It comes back as part of a refund, because Taylor's real rate on those dollars is 12%. |
 | 4. Pay Stub D | | See "Pay Stub D: the 4 errors" above. |
-| 5. LES | 1 | BAS and BAH |
+| Extension: LES | 1 | BAS and BAH |
 | | 2 | Base pay only: $3,303 × 6.2% = $204.79 |
 | | 3 | 401(k) |
 | | 4 | No. Casey's $2,126.95 in allowances is tax-free. A civilian earning $5,430 pays tax on all of it, so takes home less. |
-| 6. W-4 | 1 | Morgan. The $4,400 in Step 3 lowers withholding. |
+| 5. W-4 | 1 | Morgan. The $4,400 in Step 3 lowers withholding. |
 | | 2 | Sam would probably owe money (about $2,040). |
-| 8. 1040 | 1 | To get the $312 withheld back. Not filing means giving it up. |
+| 7. 1040 | 1 | To get the $312 withheld back. Not filing means giving it up. |
 | | 2 | The stipend was withheld at 22%, but Taylor's top rate is 12%. |
 | | 3 | Step 2 (multiple jobs) |
 
@@ -282,7 +282,7 @@ Quiz answer keys are in the Quiz file.
 
 **Day 1:** all the money you earn; the money you take home; taxes and deductions. Hourly: hour, hourly rate. Salary: year, paychecks. Overtime after 40 hours, 1.5 times. Weekly 52, biweekly 26, semimonthly 24, monthly 12. Practice answers are in the Day 1 key above.
 
-**Day 2:** a pay stub shows what you earned and what was taken out. Social Security 6.2%; Medicare 1.45%; FICA 7.65%. Employer matches $1 for $1. Pre-tax deductions mean you pay less income tax. YTD adds every paycheck since January 1, so it includes this one. Stipends: 22%. Military: BAS (food) and BAH (housing).
+**Day 2:** a pay stub shows what you earned and what was taken out. Social Security 6.2%; Medicare 1.45%; FICA 7.65%. Employer matches $1 for $1. Pre-tax deductions mean you pay less income tax. YTD adds every paycheck since January 1, so it includes this one. Stipends: 22%. Military (optional): BAS (food) and BAH (housing).
 
 **Day 3:** the W-4 tells your employer how much federal income tax to withhold. Fill it out when you start a job and when your life changes (marriage, a child, a second job). Withholding is money taken out of each paycheck toward your yearly tax. Too much: refund. Too little: owe. Steps: 1 Enter personal information; 2 Multiple jobs or spouse works (if it applies); 3 Claim dependent and other credits (if you have dependents); 4 Other adjustments; 5 Sign here. irs.gov/w4. Two jobs: each withholds as if it's your only job; you'll probably owe.
 

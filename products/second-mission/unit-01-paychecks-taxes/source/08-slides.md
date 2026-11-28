@@ -124,13 +124,13 @@ Pay Stub D has 4 errors
 Race your partner to find and fix all 4
 Hint: check every multiplication and every subtraction
 
-## Military pay: the LES
+## Optional: Military pay (LES)
 Service members get a monthly Leave and Earnings Statement (LES)
 Base pay is taxed
 BAS (food) and BAH (housing) are not taxed
 Social Security and Medicare come from base pay only
 
-## Military vs. civilian
+## Optional: Military vs. civilian
 E-4, over 2 years: $5,429.95 total entitlements
 $2,126.95 of that is tax-free
 Ask: A civilian job offers $5,430 a month. Is that the same pay?
@@ -274,7 +274,7 @@ The government doesn't pay you interest on it
 New for 2025–2028: deductions for qualified tips (up to $25,000) and overtime (up to $12,500)
 
 ## Your turn
-Practice Forms, Section 8: simplified 1040s for Jordan and Taylor
+Practice Forms, Section 7: simplified 1040s for Jordan and Taylor
 Early finishers: Sam's two W-2s
 
 ## Project, Part 4: Tax Time

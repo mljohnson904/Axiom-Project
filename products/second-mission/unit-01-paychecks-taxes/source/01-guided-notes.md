@@ -66,7 +66,7 @@ A **pay stub** shows ______________________________________________ for one pay 
 
 **Stipends and bonuses:** Employers may withhold a flat ______% federal tax on bonuses and stipends. This is withholding, not your final tax.
 
-**Military pay:** Service members get an LES each month. Two allowances, ______ (food) and ______ (housing), are **not taxed**.
+**Military pay:** (Optional extension) Service members get an LES each month. Two allowances, ______ (food) and ______ (housing), are **not taxed**.
 
 # Day 3: The W-4 and Withholding
 

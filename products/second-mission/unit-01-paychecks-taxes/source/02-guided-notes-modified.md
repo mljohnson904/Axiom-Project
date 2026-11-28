@@ -67,7 +67,7 @@ Medicare: $100.00 × 0.0145 = $1.45
 Social Security: $600.00 × 0.062 = ______________
 Medicare: $600.00 × 0.0145 = ______________
 
-**Military pay:** The allowances for food (BAS) and housing (BAH) are **not taxed**. Circle one: Military allowances are **taxed / not taxed**.
+**Military pay:** (Optional extension) The allowances for food (BAS) and housing (BAH) are **not taxed**. Circle one: Military allowances are **taxed / not taxed**.
 
 # Day 3: The W-4 and Withholding
 

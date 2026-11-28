@@ -121,39 +121,7 @@ Name: ______________________________ Period: ______
 | 3 | | |
 | 4 | | |
 
-# Section 5: Military pay statement vs. civilian pay stub (Day 2)
-
-Service members get a monthly **Leave and Earnings Statement (LES)**. This is a simplified version for an E-4 (Specialist or Corporal) with just over 2 years of service. Base pay and BAS are the real 2026 rates. BAH is an example, because it depends on where the service member is stationed.
-
-**Simplified LES** · SPC Casey Nguyen · E-4 · Over 2 years · March 2026
-
-| Leave and Earnings Statement | Amount | Taxed? |
-|---|---:|---|
-| **Entitlements** |  |  |
-| Base pay | $3,303.00 | Yes |
-| BAS (Basic Allowance for Subsistence: food) | $476.95 | No |
-| BAH (Basic Allowance for Housing: example) | $1,650.00 | No |
-| **Total entitlements** | **$5,429.95** |  |
-| **Deductions** |  |  |
-| Federal income tax | $194.88 |  |
-| Social Security (FICA) | $204.79 |  |
-| Medicare | $47.89 |  |
-| SGLI (life insurance, example amount) | $26.00 |  |
-| TSP retirement (5% of base pay, pre-tax) | $165.15 |  |
-| State income tax (legal home state has no income tax, example) | $0.00 |  |
-| **Total deductions** | **$638.71** |  |
-| **Net pay** | **$4,791.24** |  |
-
-**Questions**
-
-1. Which two entitlements are not taxed? ______________________
-2. Social Security is figured on which amount? Show the math.\
-   ______________________
-3. The military's retirement plan is the TSP. What is the civilian version you saw on Pay Stub B? ________
-4. A civilian job offers $5,430 a month. Is that the same as Casey's military pay? Explain.\
-   ______________________________________________
-
-# Section 6: W-4 practice (Day 3)
+# Section 5: W-4 practice (Day 3)
 
 Use the current Form W-4 from **irs.gov/w4** or this practice worksheet. For each person, decide what goes in each step.
 
@@ -178,7 +146,7 @@ Use the current Form W-4 from **irs.gov/w4** or this practice worksheet. For eac
 2. What would happen to Sam at tax time if Sam skipped Step 2?\
    ______________________
 
-# Section 7: Form W-2s (Day 4)
+# Section 6: Form W-2s (Day 4)
 
 A W-2 comes from your employer by January 31. It shows what you earned and what was withheld for the whole year.
 
@@ -200,7 +168,7 @@ A W-2 comes from your employer by January 31. It shows what you earned and what 
 | Box 1 Wages | $28,000.00 | $22,000.00 |
 | Box 2 Federal income tax withheld | $1,190.00 | $590.00 |
 
-# Section 8: Simplified Form 1040 (Day 4)
+# Section 7: Simplified Form 1040 (Day 4)
 
 This is a simplified version of the real Form 1040 for single filers whose only income is wages. The steps are the same as the real form.
 
@@ -234,5 +202,39 @@ This is a simplified version of the real Form 1040 for single filers whose only 
    ______________________
 3. Sam owes money. Which W-4 step would have prevented this?\
    ______________________
+
+# Optional Extension: Military pay statement vs. civilian pay stub (Day 2, 5–10 minutes)
+
+*Use this if it fits your class, for example if students are thinking about enlisting or come from military families. Nothing else in the unit depends on it.*
+
+Service members get a monthly **Leave and Earnings Statement (LES)**. This is a simplified version for an E-4 (Specialist or Corporal) with just over 2 years of service. Base pay and BAS are the real 2026 rates. BAH is an example, because it depends on where the service member is stationed.
+
+**Simplified LES** · SPC Casey Nguyen · E-4 · Over 2 years · March 2026
+
+| Leave and Earnings Statement | Amount | Taxed? |
+|---|---:|---|
+| **Entitlements** |  |  |
+| Base pay | $3,303.00 | Yes |
+| BAS (Basic Allowance for Subsistence: food) | $476.95 | No |
+| BAH (Basic Allowance for Housing: example) | $1,650.00 | No |
+| **Total entitlements** | **$5,429.95** |  |
+| **Deductions** |  |  |
+| Federal income tax | $194.88 |  |
+| Social Security (FICA) | $204.79 |  |
+| Medicare | $47.89 |  |
+| SGLI (life insurance, example amount) | $26.00 |  |
+| TSP retirement (5% of base pay, pre-tax) | $165.15 |  |
+| State income tax (legal home state has no income tax, example) | $0.00 |  |
+| **Total deductions** | **$638.71** |  |
+| **Net pay** | **$4,791.24** |  |
+
+**Questions**
+
+1. Which two entitlements are not taxed? ______________________
+2. Social Security is figured on which amount? Show the math.\
+   ______________________
+3. The military's retirement plan is the TSP. What is the civilian version you saw on Pay Stub B? ________
+4. A civilian job offers $5,430 a month. Is that the same as Casey's military pay? Explain.\
+   ______________________________________________
 
 © 2026 Second Mission. Licensed for one teacher's classroom use.

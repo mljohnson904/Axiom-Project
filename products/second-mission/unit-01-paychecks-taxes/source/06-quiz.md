@@ -62,11 +62,11 @@ b\) increases your income tax\
 c\) is the same as Medicare\
 d\) is a type of state tax
 
-**10.** Which part of a service member's pay is NOT taxed?\
-a\) base pay\
-b\) BAH (housing allowance)\
-c\) overtime\
-d\) a signing bonus
+**10.** Medicare tax is withheld from:\
+a\) only the first $184,500 of wages\
+b\) all of your wages\
+c\) only overtime pay\
+d\) only tips
 
 **11.** If you get a raise that moves you into the 22% bracket:\
 a\) all your income is taxed at 22%\
@@ -164,11 +164,11 @@ b\) doubles\
 c\) goes to Social Security\
 d\) comes back as part of a refund
 
-**10.** BAS and BAH on a military LES are:\
-a\) not taxed\
-b\) taxed at 22%\
-c\) taxed only by the state\
-d\) a type of FICA
+**10.** In 2026, Social Security tax stops being withheld once your wages for the year reach:\
+a\) $184,500\
+b\) $16,100\
+c\) $50,400\
+d\) $200,000
 
 **11.** Moving into a higher tax bracket means:\
 a\) only the dollars above the line are taxed at the higher rate\
