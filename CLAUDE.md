@@ -34,6 +34,7 @@ Full plan: `products/second-mission/PLAN.md`
 ## Non-negotiable rules
 
 1. **Never use the owner's school/district accounts, time, or files.** All business work goes in the owner's personal Google account. Never copy district-owned classroom materials. Build everything fresh.
+   - The owner builds their own classroom materials with school-provided Claude and Gemini accounts. Those materials are separate from Second Mission. Never accept school-built lessons, prompts or outputs as input here, and never suggest moving Second Mission files into school tools.
 2. **Verify every tax, credit and investing figure** against current official sources (IRS, CFPB, SSA, etc.), and state the tax year in the teacher guide. Flag anything you couldn't verify.
 3. **No new apps or software tools until a product sells.** The earlier Axiom project stalled because time went into building tools instead of selling. The old Axiom work is in `archive/axiom/` for reference only.
 4. Ship one product a week. A good product listed beats a perfect one in drafts.
@@ -57,8 +58,12 @@ Owner's open to-dos (ask about these early, then drop the subject once each one 
 - [x] Vercel: disconnect the old `axiom-follow-up-command-center` project (its builds fail now that the app is in the archive), or change its Root Directory to `archive/axiom/follow-up-command-center`
 - [x] Connect the personal Google account (Gmail, Drive, Docs, Slides) to Claude
 - [ ] Look up the district's outside employment and intellectual property policy
-- [ ] Create the TpT seller account "Second Mission" (the free plan is fine)
+- [ ] Create the TpT seller account "Second Mission". There is no free plan now: Basic is $29 one-time (55% of each sale minus $0.30 per resource); Exclusive is $59.95/year (77.5%). Recommended: Basic. Owner hasn't decided; raise it again when Unit 1 is approved and ready to list. Check the district policy first.
 
 ## Your next task
+
+Unit 1 is drafted and waiting on the owner's review (see Status). Make any changes the owner asks for, then draft the cover, preview pages and TpT listing copy. After that, start Unit 2: Credit & Credit Scores.
+
+### Done: original Unit 1 brief
 
 **Build Unit 1: Paychecks & Taxes**, following its OUTLINE.md: teacher guide, slides, guided notes (standard plus a modified version for students who need support), practice forms, daily warm-ups and exit tickets, the "First Real Paycheck" project, a 20-question quiz in two versions with answer keys, and the "Pay Stub Detective" sub plan (also the free sample). Put it in the owner's **personal** Google Drive in a "Second Mission / Unit 1" folder. Then give the owner one short review checklist.
