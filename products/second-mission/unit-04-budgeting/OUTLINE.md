@@ -1,4 +1,4 @@
-# Unit 1 — Budgeting & Spending Plans (product outline)
+# Unit 4 — Budgeting & Spending Plans (product outline)
 
 **Listing title (draft):** Budgeting Unit for High School Personal Finance | Ready-to-Teach Slides, Guided Notes, Project & Quiz
 **Grade:** 9–12 · **Length:** 5 class days (50–90 min) · **Price:** $12

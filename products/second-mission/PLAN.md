@@ -10,7 +10,7 @@
 | Line | Buyer | Where it sells | Price |
 |---|---|---|---|
 | 1. Personal Finance Units (main) | High school teachers, especially coaches assigned to teach personal finance | Teachers Pay Teachers (TpT), later own store | $8–15 per unit, $35–60 bundles, $100+ full year |
-| 2. Military-to-Civilian Money Transition Guide (test) | Service members separating/retiring, veteran followers | Link in bio (Stan Store / Gumroad) | $15–29 |
+| 2. Military-to-Civilian Money Transition Guide (later) | Service members separating/retiring, veteran followers | Link in bio (Stan Store / Gumroad) | $15–29 — build once audience reaches ~1,000 |
 
 ## Rules
 
@@ -23,8 +23,8 @@
 
 | Month | Goal | Decision point |
 |---|---|---|
-| Dec | Business setup, Unit 1 (Budgeting) listed, veteran guide drafted, posting 3x/week | Is setup done? |
-| Jan | Units 2–3 listed, veteran guide launched to followers, free product listed (lead magnet) | Did the veteran guide sell 5+? Grow it or drop it |
+| Dec | Business setup, Unit 1 (Paychecks & Taxes) listed before tax-season teaching starts, posting 3x/week | Is setup done? |
+| Jan | Units 2–3 (Credit, Investing) listed, free product listed (lead magnet) | Which unit gets the most views/favorites? |
 | Feb | Units 4–6, first bundle | Upgrade TpT plan once sales cover the fee |
 | Mar | Units 7–9 | Which unit sells best → make more like it |
 | Apr | Units 10–12, own store + email list | Add a second marketplace? |
@@ -52,6 +52,8 @@ The real sales spike is late July–September (back to school). The goal of thes
 
 ## Social media (Instagram, YouTube, TikTok)
 
+Starting point: ~119 Instagram followers, 11 YouTube subscribers. Social is for growth, not sales, in months 1–6. Lead with credit and investing topics — students found them most interesting, so they make the most watchable videos.
+
 One short video, posted to all three. Three content pillars:
 
 1. **"What I teach my students about money"** — one concept, 30–60 seconds. Drives teachers to the TpT store.
@@ -60,13 +62,13 @@ One short video, posted to all three. Three content pillars:
 
 ## Unit roadmap (Line 1)
 
-1. Budgeting & Spending Plans ← first
-2. Paychecks & Taxes
-3. Banking & Checking Accounts
-4. Credit & Credit Scores
-5. Debt & Loans (including student loans)
-6. Saving & Emergency Funds
-7. Investing Basics
+1. Paychecks & Taxes ← first (students struggle most = teachers need it most; teachers cover it Jan–Apr)
+2. Credit & Credit Scores (students' favorite)
+3. Investing Basics (students' favorite)
+4. Budgeting & Spending Plans
+5. Banking & Checking Accounts
+6. Debt & Loans (including student loans)
+7. Saving & Emergency Funds
 8. Insurance (owner has industry experience — a differentiator)
 9. Buying a Car
 10. Renting & Housing
