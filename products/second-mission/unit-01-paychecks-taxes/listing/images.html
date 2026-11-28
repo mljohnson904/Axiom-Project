@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Unit 1 listing images</title>
+<style>
+  :root {
+    --navy: #1f3a5f;
+    --navy-2: #2c4f7c;
+    --gold: #e0a526;
+    --cream: #faf6ee;
+    --ink: #1d2433;
+    --muted: #5b6475;
+    --line: #d7dce4;
+    --green: #2f7d4f;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Inter", sans-serif; background: #888; color: var(--ink); }
+  .img { width: 750px; height: 750px; position: relative; overflow: hidden; background: var(--cream); margin: 20px; }
+  .band { background: var(--navy); color: #fff; }
+  .brand { font-weight: 800; letter-spacing: 0.14em; font-size: 15px; text-transform: uppercase; }
+  .brand span { color: var(--gold); }
+  .pill { display: inline-block; border-radius: 999px; padding: 7px 16px; font-weight: 700; font-size: 16px; }
+  .gold-pill { background: var(--gold); color: var(--navy); }
+  .ghost-pill { border: 2px solid rgba(255,255,255,0.55); color: #fff; }
+  h1 { font-weight: 900; line-height: 0.95; letter-spacing: -0.02em; }
+  table.stub { width: 100%; border-collapse: collapse; font-size: 15px; }
+  table.stub th, table.stub td { border: 1px solid var(--line); padding: 6px 10px; }
+  table.stub th { background: #e8eef4; text-align: left; font-weight: 700; }
+  table.stub td.n, table.stub th.n { text-align: right; font-variant-numeric: tabular-nums; }
+  table.stub tr.sec td { font-weight: 700; background: #f4f6f9; }
+  table.stub tr.tot td { font-weight: 800; }
+  .footer { position: absolute; left: 0; right: 0; bottom: 0; height: 58px; display: flex; align-items: center; justify-content: space-between; padding: 0 36px; }
+  .footer .small { font-size: 14px; font-weight: 600; opacity: 0.9; }
+</style>
+</head>
+<body>
+
+<!-- 1. Unit 1 cover -->
+<div class="img" id="cover">
+  <div class="band" style="height: 470px; padding: 44px 48px;">
+    <div class="brand">Second <span>Mission</span> · Personal Finance</div>
+    <div style="margin-top: 34px; font-size: 22px; font-weight: 700; color: var(--gold);">HIGH SCHOOL · GRADES 9–12</div>
+    <h1 style="font-size: 96px; margin-top: 12px;">Paychecks<br>&amp; Taxes</h1>
+    <div style="margin-top: 22px; font-size: 26px; font-weight: 600; opacity: 0.95;">Complete 5-day unit · No prep</div>
+    <div style="margin-top: 26px; display: flex; gap: 10px; flex-wrap: wrap;">
+      <span class="pill gold-pill">Updated for tax year 2026</span>
+      <span class="pill ghost-pill">Google Slides &amp; Docs</span>
+    </div>
+  </div>
+  <div style="padding: 34px 48px; display: grid; grid-template-columns: 1fr 1fr; gap: 12px 24px; font-size: 20px; font-weight: 600;">
+    <div>✓ 57 ready-to-teach slides</div>
+    <div>✓ Guided notes, 2 versions</div>
+    <div>✓ Pay stub &amp; tax form practice</div>
+    <div>✓ "First Real Paycheck" project</div>
+    <div>✓ Quiz, 2 versions + keys</div>
+    <div>✓ No-prep sub plan</div>
+    <div>✓ Daily warm-ups &amp; exit tickets</div>
+    <div>✓ Step-by-step teacher guide</div>
+  </div>
+  <div class="footer band"><span class="brand">Second <span>Mission</span></span><span class="small">Made by a veteran who teaches personal finance</span></div>
+</div>
+
+<!-- 2. What's inside -->
+<div class="img" id="inside">
+  <div class="band" style="padding: 30px 48px 26px;">
+    <div class="brand">Paychecks &amp; Taxes · What's inside</div>
+    <h1 style="font-size: 44px; margin-top: 10px;">Everything for five days</h1>
+  </div>
+  <div style="padding: 22px 48px; display: grid; grid-template-columns: 1fr 1fr; gap: 12px;">
+    <div style="background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;"><div style="font-weight:800;font-size:19px;color:var(--navy)">Teacher guide</div><div style="font-size:15px;color:var(--muted);margin-top:3px">Day-by-day pacing, every answer key, and "never taught taxes?" background notes</div></div>
+    <div style="background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;"><div style="font-weight:800;font-size:19px;color:var(--navy)">Slides, Days 1–5</div><div style="font-size:15px;color:var(--muted);margin-top:3px">57 editable Google Slides with warm-ups, discussion prompts and exit tickets</div></div>
+    <div style="background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;"><div style="font-weight:800;font-size:19px;color:var(--navy)">Guided notes</div><div style="font-size:15px;color:var(--muted);margin-top:3px">Standard version plus a modified version with word banks and worked examples</div></div>
+    <div style="background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;"><div style="font-weight:800;font-size:19px;color:var(--navy)">Practice forms</div><div style="font-size:15px;color:var(--muted);margin-top:3px">Pay stubs, a find-the-errors stub, W‑4 practice, W‑2s and a simplified 1040</div></div>
+    <div style="background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;"><div style="font-weight:800;font-size:19px;color:var(--navy)">"First Real Paycheck" project</div><div style="font-size:15px;color:var(--muted);margin-top:3px">Students take a job offer all the way from W‑4 to a filed tax return</div></div>
+    <div style="background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;"><div style="font-weight:800;font-size:19px;color:var(--navy)">Quiz, two versions</div><div style="font-size:15px;color:var(--muted);margin-top:3px">20 questions each, with answer keys showing the work</div></div>
+    <div style="background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;"><div style="font-weight:800;font-size:19px;color:var(--navy)">No-prep sub plan</div><div style="font-size:15px;color:var(--muted);margin-top:3px">"Pay Stub Detective": a full day any substitute can run</div></div>
+    <div style="background:#fff;border:2px solid var(--gold);border-radius:12px;padding:12px 16px;"><div style="font-weight:800;font-size:19px;color:var(--navy)">Bonus: military pay</div><div style="font-size:15px;color:var(--muted);margin-top:3px">Optional extension comparing a military LES to a civilian pay stub</div></div>
+  </div>
+  <div class="footer band"><span class="brand">Second <span>Mission</span></span><span class="small">Tax year 2026 figures, checked against IRS sources</span></div>
+</div>
+
+<!-- 3. Sample pay stub -->
+<div class="img" id="stub">
+  <div class="band" style="padding: 34px 48px 30px;">
+    <div class="brand">Paychecks &amp; Taxes · Day 2</div>
+    <h1 style="font-size: 46px; margin-top: 12px;">Students decode real-format<br>pay stubs line by line</h1>
+  </div>
+  <div style="padding: 24px 48px 0;">
+    <div style="font-size: 15px; color: var(--muted); margin-bottom: 10px;"><b style="color:var(--ink)">Riverside Grocery</b> · Employee: <b style="color:var(--ink)">Jordan Reyes</b> · Biweekly</div>
+    <table class="stub">
+      <tr><th>Pay stub</th><th class="n">Hours</th><th class="n">Rate</th><th class="n">This period</th><th class="n">Year to date</th></tr>
+      <tr class="sec"><td colspan="5">Earnings</td></tr>
+      <tr><td>Regular pay</td><td class="n">48.00</td><td class="n">$12.50</td><td class="n">$600.00</td><td class="n">$2,400.00</td></tr>
+      <tr class="tot"><td>Gross pay</td><td></td><td></td><td class="n">$600.00</td><td class="n">$2,400.00</td></tr>
+      <tr class="sec"><td colspan="5">Taxes and deductions</td></tr>
+      <tr><td>Federal income tax</td><td></td><td></td><td class="n">$0.00</td><td class="n">$0.00</td></tr>
+      <tr><td>Social Security</td><td></td><td></td><td class="n">$37.20</td><td class="n">$148.80</td></tr>
+      <tr><td>Medicare</td><td></td><td></td><td class="n">$8.70</td><td class="n">$34.80</td></tr>
+      <tr><td>State income tax</td><td></td><td></td><td class="n">$18.00</td><td class="n">$72.00</td></tr>
+      <tr class="tot"><td>Net pay</td><td></td><td></td><td class="n">$536.10</td><td class="n">$2,144.40</td></tr>
+    </table>
+    <div style="margin-top: 20px; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; font-size: 16px;">
+      <div style="background:#fff;border-left:5px solid var(--gold);padding:12px 14px;"><b>Why is federal tax $0?</b><br><span style="color:var(--muted)">Students find out how the standard deduction works</span></div>
+      <div style="background:#fff;border-left:5px solid var(--gold);padding:12px 14px;"><b>Find the 4 errors</b><br><span style="color:var(--muted)">A "Pay Stub Detective" race on a stub with mistakes</span></div>
+    </div>
+  </div>
+  <div class="footer band"><span class="brand">Second <span>Mission</span></span><span class="small">Also includes a teacher's stub with a coaching stipend</span></div>
+</div>
+
+<!-- 4. Project flow -->
+<div class="img" id="project">
+  <div class="band" style="padding: 34px 48px 30px;">
+    <div class="brand">Paychecks &amp; Taxes · Project</div>
+    <h1 style="font-size: 54px; margin-top: 12px;">"First Real Paycheck"</h1>
+    <div style="font-size: 20px; margin-top: 10px; opacity: 0.95;">Each student follows one job offer from hiring to tax time</div>
+  </div>
+  <div style="padding: 30px 48px 0; display: flex; flex-direction: column; gap: 12px;">
+    <div style="display:flex;align-items:center;gap:16px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px;"><div style="flex:none;width:46px;height:46px;border-radius:50%;background:var(--navy);color:#fff;font-weight:800;font-size:20px;display:flex;align-items:center;justify-content:center;">1</div><div><b style="font-size:20px">Pick a job offer</b><div style="color:var(--muted);font-size:16px">Lifeguard, pharmacy tech or office assistant. Calculate gross pay.</div></div></div>
+    <div style="display:flex;align-items:center;gap:16px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px;"><div style="flex:none;width:46px;height:46px;border-radius:50%;background:var(--navy);color:#fff;font-weight:800;font-size:20px;display:flex;align-items:center;justify-content:center;">2</div><div><b style="font-size:20px">Build the first pay stub</b><div style="color:var(--muted);font-size:16px">Figure Social Security, Medicare, state tax and net pay.</div></div></div>
+    <div style="display:flex;align-items:center;gap:16px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px;"><div style="flex:none;width:46px;height:46px;border-radius:50%;background:var(--navy);color:#fff;font-weight:800;font-size:20px;display:flex;align-items:center;justify-content:center;">3</div><div><b style="font-size:20px">Fill out the W-4</b><div style="color:var(--muted);font-size:16px">And explain what changes if they take a second job.</div></div></div>
+    <div style="display:flex;align-items:center;gap:16px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px;"><div style="flex:none;width:46px;height:46px;border-radius:50%;background:var(--navy);color:#fff;font-weight:800;font-size:20px;display:flex;align-items:center;justify-content:center;">4</div><div><b style="font-size:20px">File a return from the W-2</b><div style="color:var(--muted);font-size:16px">A simplified 1040: refund or owe, and why.</div></div></div>
+    <div style="display:flex;align-items:center;gap:16px;background:#fff;border:2px solid var(--gold);border-radius:12px;padding:14px 18px;"><div style="flex:none;width:46px;height:46px;border-radius:50%;background:var(--gold);color:var(--navy);font-weight:800;font-size:20px;display:flex;align-items:center;justify-content:center;">5</div><div><b style="font-size:20px">Reflect and compare</b><div style="color:var(--muted);font-size:16px">Who got a bigger refund, and what does that teach?</div></div></div>
+  </div>
+  <div class="footer band"><span class="brand">Second <span>Mission</span></span><span class="small">Point breakdown and answer keys for all three offers</span></div>
+</div>
+
+<!-- 5. Free sample cover -->
+<div class="img" id="free-cover">
+  <div class="band" style="height: 500px; padding: 44px 48px;">
+    <div class="brand">Second <span>Mission</span> · Personal Finance</div>
+    <div style="margin-top: 30px;"><span class="pill gold-pill" style="font-size: 22px; padding: 9px 22px;">FREE</span></div>
+    <h1 style="font-size: 88px; margin-top: 22px;">Pay Stub<br>Detective</h1>
+    <div style="margin-top: 22px; font-size: 26px; font-weight: 600;">A no-prep sub plan for high school<br>personal finance · Grades 9–12</div>
+  </div>
+  <div style="padding: 32px 48px; font-size: 22px; font-weight: 600; display: flex; flex-direction: column; gap: 12px;">
+    <div>✓ One full class period, any substitute can run it</div>
+    <div>✓ Students check every line of a real-format pay stub</div>
+    <div>✓ Sub instructions and answer key included</div>
+  </div>
+  <div class="footer band"><span class="brand">Second <span>Mission</span></span><span class="small">Tax year 2026</span></div>
+</div>
+
+<!-- 6. Free sample preview -->
+<div class="img" id="free-preview">
+  <div class="band" style="padding: 34px 48px 30px;">
+    <div class="brand">Pay Stub Detective · Free</div>
+    <h1 style="font-size: 44px; margin-top: 12px;">"I worked 56 hours at $14.<br>Why did I only get $684.02?"</h1>
+  </div>
+  <div style="padding: 24px 48px 0;">
+    <div style="font-size: 15px; color: var(--muted); margin-bottom: 10px;"><b style="color:var(--ink)">Starlight Cinema</b> · Employee: <b style="color:var(--ink)">Riley Chen</b> · Every two weeks</div>
+    <table class="stub">
+      <tr><th>Pay stub</th><th class="n">Hours</th><th class="n">Rate</th><th class="n">This period</th><th class="n">Year to date</th></tr>
+      <tr><td>Regular pay</td><td class="n">56.00</td><td class="n">$14.00</td><td class="n">$784.00</td><td class="n">$3,136.00</td></tr>
+      <tr><td>Federal income tax</td><td></td><td></td><td class="n">$16.48</td><td class="n">$65.92</td></tr>
+      <tr><td>Social Security</td><td></td><td></td><td class="n">$48.61</td><td class="n">$194.44</td></tr>
+      <tr><td>Medicare</td><td></td><td></td><td class="n">$11.37</td><td class="n">$45.48</td></tr>
+      <tr><td>State income tax</td><td></td><td></td><td class="n">$23.52</td><td class="n">$94.08</td></tr>
+      <tr class="tot"><td>Net pay</td><td></td><td></td><td class="n">$684.02</td><td class="n">$2,736.08</td></tr>
+    </table>
+    <div style="margin-top: 22px; font-size: 19px; line-height: 1.45;">Students gather the evidence, check the math and decide: <b>did anyone steal Riley's money?</b></div>
+    <div style="margin-top: 14px; font-size: 16px; color: var(--muted);">Want the full week? See the complete <b style="color:var(--navy)">Paychecks &amp; Taxes</b> unit in the Second Mission store.</div>
+  </div>
+  <div class="footer band"><span class="brand">Second <span>Mission</span></span><span class="small">Sub instructions + answer key included</span></div>
+</div>
+
+</body>
+</html>

@@ -62,7 +62,7 @@ Owner's open to-dos (ask about these early, then drop the subject once each one 
 
 ## Your next task
 
-Unit 1 is drafted and waiting on the owner's review (see Status). Make any changes the owner asks for, then draft the cover, preview pages and TpT listing copy. After that, start Unit 2: Credit & Credit Scores.
+Unit 1 is approved by the owner (layout and content; the military LES is now an optional extension). Listing drafts are done: `products/second-mission/unit-01-paychecks-taxes/listing/` and Drive folder Unit 1 / Listing Drafts. They wait on the owner's answers to the decisions at the end of LISTING.md and on the TpT account. When the owner is ready to list, build the delivery files (PDF with "make a copy" links, plus Word and PowerPoint versions). Next build: Unit 2, Credit & Credit Scores.
 
 ### Done: original Unit 1 brief
 
