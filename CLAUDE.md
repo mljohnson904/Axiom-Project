@@ -49,12 +49,13 @@ Full plan: `products/second-mission/PLAN.md`
 Done:
 - Business chosen; plan and the first two unit outlines are written.
 - Repo reorganized for Second Mission; Axiom work moved to `archive/axiom/`.
+- 2026-11-28: Unit 1 (Paychecks & Taxes) drafted for tax year 2026. Source files: `products/second-mission/unit-01-paychecks-taxes/source/`. Google Docs/Slides are in the owner's personal Drive: Second Mission / Unit 1 - Paychecks & Taxes. Waiting on owner review (`REVIEW-CHECKLIST.md`).
 
 Owner's open to-dos (ask about these early, then drop the subject once each one is done):
-- [ ] Merge PR #27 (adds all of the above)
+- [x] Merge PR #27 (adds all of the above)
 - [ ] Rename the repo to `second-mission`
 - [ ] Vercel: disconnect the old `axiom-follow-up-command-center` project (its builds fail now that the app is in the archive), or change its Root Directory to `archive/axiom/follow-up-command-center`
-- [ ] Connect the personal Google account (Gmail, Drive, Docs, Slides) to Claude
+- [x] Connect the personal Google account (Gmail, Drive, Docs, Slides) to Claude
 - [ ] Look up the district's outside employment and intellectual property policy
 - [ ] Create the TpT seller account "Second Mission" (the free plan is fine)
 

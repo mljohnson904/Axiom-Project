@@ -120,7 +120,7 @@ Federal withholding amounts on the practice pay stubs were estimated with the IR
 
 1. **Warm-up.**
 2. **Slides through "The 5 steps of the W-4" (15 min):** what the W-4 does; Steps 1–5. Show students where to get the current form: **irs.gov/w4**.
-3. **W-4 practice (20 min):** three situations (Practice Forms, Section 5). You can use the official W-4 (print from irs.gov — IRS forms are free to copy) or the W-4 Practice Worksheet included here.
+3. **W-4 practice (20 min):** three situations (Practice Forms, Section 6). You can use the official W-4 (print from irs.gov — IRS forms are free to copy) or the W-4 Practice Worksheet included here.
 4. **The two-jobs surprise (10 min):** slides "The two-jobs surprise" and "How Step 2 fixes it." Sam has two jobs and skipped Step 2. Each employer withholds as if it's Sam's only job. Sam owes $2,040 at tax time.
 5. **Project Part 3.**
 6. **Exit ticket.**
