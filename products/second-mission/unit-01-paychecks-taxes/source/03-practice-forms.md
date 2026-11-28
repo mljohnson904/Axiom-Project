@@ -10,62 +10,60 @@ Name: ______________________________ Period: ______
 
 **Riverside Grocery** · Employee: **Jordan Reyes** · Pay period: 02/23/2026 to 03/08/2026 · Pay date: 03/13/2026 · Pay frequency: Every two weeks (biweekly)
 
-| Earnings | Hours | Rate | This period | Year to date |
-|---|---|---|---|---|
+| Pay stub | Hours | Rate | This period | Year to date |
+|---|---:|---:|---:|---:|
+| **Earnings** |  |  |  |  |
 | Regular pay | 48.00 | $12.50 | $600.00 | $2,400.00 |
-| **Gross pay** | | | **$600.00** | **$2,400.00** |
-
-| Taxes and deductions | This period | Year to date |
-|---|---|---|
-| Federal income tax | $0.00 | $0.00 |
-| Social Security | $37.20 | $148.80 |
-| Medicare | $8.70 | $34.80 |
-| State income tax | $18.00 | $72.00 |
-| **Total deductions** | **$63.90** | **$255.60** |
-
-| **Net pay** | **$536.10** | **$2,144.40** |
-|---|---|---|
+| **Gross pay** |  |  | **$600.00** | **$2,400.00** |
+| **Taxes and deductions** |  |  |  |  |
+| Federal income tax |  |  | $0.00 | $0.00 |
+| Social Security |  |  | $37.20 | $148.80 |
+| Medicare |  |  | $8.70 | $34.80 |
+| State income tax |  |  | $18.00 | $72.00 |
+| **Total deductions** |  |  | **$63.90** | **$255.60** |
+| **Net pay** |  |  | **$536.10** | **$2,144.40** |
 
 **Questions**
 
-1. How did the employer get $600.00 for gross pay? Show the math. ______________________
+1. How did the employer get $600.00 for gross pay? Show the math.\
+   ______________________
 2. Check the Social Security line. What percent of gross pay is it? ________
 3. Check the Medicare line. What percent of gross pay is it? ________
-4. Why do you think Jordan has $0.00 federal income tax withheld? ______________________________________________
+4. Why do you think Jordan has $0.00 federal income tax withheld?\
+   ______________________________________________
 5. What percent of gross pay did Jordan actually take home? (Net ÷ Gross) ________
-6. How many paychecks has Jordan received this year? How do you know? ______________________
+6. How many paychecks has Jordan received this year? How do you know?\
+   ______________________
 
 # Section 2: Pay Stub B (Day 2, with a partner)
 
 **Northgate Distribution** · Employee: **Marcus Bell** · Pay period: 02/16/2026 to 03/01/2026 · Pay date: 03/06/2026 · Biweekly
 
-| Earnings | Hours | Rate | This period | Year to date |
-|---|---|---|---|---|
+| Pay stub | Hours | Rate | This period | Year to date |
+|---|---:|---:|---:|---:|
+| **Earnings** |  |  |  |  |
 | Regular pay | 80.00 | $19.00 | $1,520.00 | $7,600.00 |
 | Overtime pay | 6.00 | $28.50 | $171.00 | $855.00 |
-| **Gross pay** | | | **$1,691.00** | **$8,455.00** |
-
-| Pre-tax deductions | This period | Year to date |
-|---|---|---|
-| Health insurance | $45.00 | $225.00 |
-| 401(k) retirement (4%) | $67.64 | $338.20 |
-
-| Taxes | This period | Year to date |
-|---|---|---|
-| Federal income tax | $105.56 | $527.80 |
-| Social Security | $102.05 | $510.25 |
-| Medicare | $23.87 | $119.35 |
-| State income tax | $47.35 | $236.75 |
-
-| **Total deductions** | **$391.47** | **$1,957.35** |
-|---|---|---|
-| **Net pay** | **$1,299.53** | **$6,497.65** |
+| **Gross pay** |  |  | **$1,691.00** | **$8,455.00** |
+| **Pre-tax deductions** |  |  |  |  |
+| Health insurance |  |  | $45.00 | $225.00 |
+| 401(k) retirement (4%) |  |  | $67.64 | $338.20 |
+| **Taxes** |  |  |  |  |
+| Federal income tax |  |  | $105.56 | $527.80 |
+| Social Security |  |  | $102.05 | $510.25 |
+| Medicare |  |  | $23.87 | $119.35 |
+| State income tax |  |  | $47.35 | $236.75 |
+| **Total deductions** |  |  | **$391.47** | **$1,957.35** |
+| **Net pay** |  |  | **$1,299.53** | **$6,497.65** |
 
 **Questions**
 
-1. What is Marcus's overtime rate? How does it relate to his regular rate? ______________________
-2. Social Security is 6.2%, but $1,691.00 × 6.2% = $104.84. The stub says $102.05. Which deduction explains the difference? (Hint: try $1,691.00 − $45.00.) ______________________
-3. The 401(k) money is not lost. Where does it go? ______________________________________________
+1. What is Marcus's overtime rate? How does it relate to his regular rate?\
+   ______________________
+2. Social Security is 6.2%, but $1,691.00 × 6.2% = $104.84. The stub says $102.05. Which deduction explains the difference? (Hint: try $1,691.00 − $45.00.)\
+   ______________________
+3. The 401(k) money is not lost. Where does it go?\
+   ______________________________________________
 4. What percent of his gross pay does Marcus take home? ________
 5. If Marcus is paid the same amount every two weeks for a full year (26 paychecks), what will his yearly gross pay be? ________
 
@@ -73,14 +71,13 @@ Name: ______________________________ Period: ______
 
 **Lakeview School District** · Employee: **Taylor Brooks**, Teacher · Pay period: March 2026 · Pay date: 03/31/2026 · Monthly
 
-| Earnings | This period |
-|---|---|
+| Pay stub | This period |
+|---|---:|
+| **Earnings** |  |
 | Teacher salary ($48,000 ÷ 12) | $4,000.00 |
 | Coaching stipend (paid once, in March) | $2,400.00 |
 | **Gross pay** | **$6,400.00** |
-
-| Deductions | This period |
-|---|---|
+| **Deductions** |  |
 | Retirement (6% of salary, pre-tax) | $240.00 |
 | Health insurance (pre-tax) | $120.00 |
 | Federal income tax on salary | $255.13 |
@@ -95,26 +92,27 @@ Name: ______________________________ Period: ______
 
 **Questions**
 
-1. Federal tax on the stipend was withheld at a flat 22%. Show that $528.00 is 22% of $2,400. ______________________
+1. Federal tax on the stipend was withheld at a flat 22%. Show that $528.00 is 22% of $2,400.\
+   ______________________
 2. The stipend also had Social Security (6.2%), Medicare (1.45%) and state tax (3%) taken out. How much of each? SS ________ Medicare ________ State ________
 3. Add up everything withheld from the $2,400 stipend. About what percent was that? ________
-4. Taylor's income puts them in the 12% tax bracket, not 22%. Predict what happens to the extra federal tax withheld from the stipend when Taylor files a tax return. ______________________________________________
+4. Taylor's income puts them in the 12% tax bracket, not 22%. Predict what happens to the extra federal tax withheld from the stipend when Taylor files a tax return.\
+   ______________________________________________
 
 # Section 4: Pay Stub D, Pay Stub Detective (Day 2, race your partner)
 
 **Burger Barn** · Employee: **Alexis Moore** · Pay period: 03/02/2026 to 03/15/2026 · Biweekly · **This stub has 4 errors.** Find them and fix them.
 
-| Earnings | Hours | Rate | This period | Year to date |
-|---|---|---|---|---|
+| Pay stub | Hours | Rate | This period | Year to date |
+|---|---:|---:|---:|---:|
+| **Earnings** |  |  |  |  |
 | Regular pay | 46.00 | $13.00 | $589.00 | $1,794.00 |
-
-| Taxes | This period | Year to date |
-|---|---|---|
-| Federal income tax | $0.00 | $0.00 |
-| Social Security | $45.75 | $111.24 |
-| Medicare | $8.67 | $8.00 |
-| State income tax | $17.94 | $53.82 |
-| **Net pay** | **$543.31** | |
+| **Taxes** |  |  |  |  |
+| Federal income tax |  |  | $0.00 | $0.00 |
+| Social Security |  |  | $45.75 | $111.24 |
+| Medicare |  |  | $8.67 | $8.00 |
+| State income tax |  |  | $17.94 | $53.82 |
+| **Net pay** |  |  | **$543.31** |  |
 
 | Error # | What's wrong | What it should be |
 |---|---|---|
@@ -129,30 +127,31 @@ Service members get a monthly **Leave and Earnings Statement (LES)**. This is a 
 
 **Simplified LES** · SPC Casey Nguyen · E-4 · Over 2 years · March 2026
 
-| Entitlements | Amount | Taxed? |
-|---|---|---|
+| Leave and Earnings Statement | Amount | Taxed? |
+|---|---:|---|
+| **Entitlements** |  |  |
 | Base pay | $3,303.00 | Yes |
 | BAS (Basic Allowance for Subsistence: food) | $476.95 | No |
 | BAH (Basic Allowance for Housing: example) | $1,650.00 | No |
-| **Total entitlements** | **$5,429.95** | |
-
-| Deductions | Amount |
-|---|---|
-| Federal income tax | $194.88 |
-| Social Security (FICA) | $204.79 |
-| Medicare | $47.89 |
-| SGLI (life insurance, example amount) | $26.00 |
-| TSP retirement (5% of base pay, pre-tax) | $165.15 |
-| State income tax (legal home state has no income tax, example) | $0.00 |
-| **Total deductions** | **$638.71** |
-| **Net pay** | **$4,791.24** |
+| **Total entitlements** | **$5,429.95** |  |
+| **Deductions** |  |  |
+| Federal income tax | $194.88 |  |
+| Social Security (FICA) | $204.79 |  |
+| Medicare | $47.89 |  |
+| SGLI (life insurance, example amount) | $26.00 |  |
+| TSP retirement (5% of base pay, pre-tax) | $165.15 |  |
+| State income tax (legal home state has no income tax, example) | $0.00 |  |
+| **Total deductions** | **$638.71** |  |
+| **Net pay** | **$4,791.24** |  |
 
 **Questions**
 
 1. Which two entitlements are not taxed? ______________________
-2. Social Security is figured on which amount? Show the math. ______________________
+2. Social Security is figured on which amount? Show the math.\
+   ______________________
 3. The military's retirement plan is the TSP. What is the civilian version you saw on Pay Stub B? ________
-4. A civilian job offers $5,430 a month. Is that the same as Casey's military pay? Explain. ______________________________________________
+4. A civilian job offers $5,430 a month. Is that the same as Casey's military pay? Explain.\
+   ______________________________________________
 
 # Section 6: W-4 practice (Day 3)
 
@@ -174,8 +173,10 @@ Use the current Form W-4 from **irs.gov/w4** or this practice worksheet. For eac
 | Step 4: Other adjustments (optional) | Other income, deductions, or extra withholding | | | |
 | Step 5: Sign | Signature and date | | | |
 
-1. Which person's W-4 will make their employer withhold the **least** tax per paycheck? Why? ______________________
-2. What would happen to Sam at tax time if Sam skipped Step 2? ______________________
+1. Which person's W-4 will make their employer withhold the **least** tax per paycheck? Why?\
+   ______________________
+2. What would happen to Sam at tax time if Sam skipped Step 2?\
+   ______________________
 
 # Section 7: Form W-2s (Day 4)
 
@@ -227,8 +228,11 @@ This is a simplified version of the real Form 1040 for single filers whose only 
 | 6 | If Line 5 is more than Line 4: **refund** = Line 5 − Line 4 | | | |
 | 7 | If Line 4 is more than Line 5: **amount you owe** = Line 4 − Line 5 | | | |
 
-1. Jordan didn't have to file a return. Why should Jordan file anyway? ______________________
-2. Where did Taylor's refund come from? (Look back at Pay Stub C.) ______________________
-3. Sam owes money. Which W-4 step would have prevented this? ______________________
+1. Jordan didn't have to file a return. Why should Jordan file anyway?\
+   ______________________
+2. Where did Taylor's refund come from? (Look back at Pay Stub C.)\
+   ______________________
+3. Sam owes money. Which W-4 step would have prevented this?\
+   ______________________
 
 © 2026 Second Mission. Licensed for one teacher's classroom use.

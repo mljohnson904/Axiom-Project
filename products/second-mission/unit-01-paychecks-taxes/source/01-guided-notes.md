@@ -37,7 +37,8 @@ Gross pay − ______________ and ______________ = Net pay
 2. You earn $16.00 an hour and work 46 hours in one week. Regular pay: ______ × ______ = ______ Overtime rate: ______ Overtime pay: ______ × ______ = ______ Gross pay = ______________
 3. Your salary is $45,000, paid biweekly. Gross pay per check = ______________
 4. Your salary is $45,000, paid semimonthly. Gross pay per check = ______________
-5. Why is the answer to #4 bigger than #3? ______________________________________________
+5. Why is the answer to #4 bigger than #3?\
+   ______________________________________________
 
 **The reveal:** I predicted my take-home pay would be ______. It was really ______. The difference is ______.
 

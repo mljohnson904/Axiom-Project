@@ -28,21 +28,18 @@ Name: ______________________________ Partner: ______________________________ Per
 
 **Starlight Cinema** · Employee: **Riley Chen** · Pay period: 02/09/2026 to 02/22/2026 · Pay date: 02/27/2026 · Paid every two weeks
 
-| Earnings | Hours | Rate | This period | Year to date |
-|---|---|---|---|---|
+| Pay stub | Hours | Rate | This period | Year to date |
+|---|---:|---:|---:|---:|
+| **Earnings** |  |  |  |  |
 | Regular pay | 56.00 | $14.00 | $784.00 | $3,136.00 |
-| **Gross pay** | | | **$784.00** | **$3,136.00** |
-
-| Taxes | This period | Year to date |
-|---|---|---|
-| Federal income tax | $16.48 | $65.92 |
-| Social Security | $48.61 | $194.44 |
-| Medicare | $11.37 | $45.48 |
-| State income tax | $23.52 | $94.08 |
-| **Total deductions** | **$99.98** | **$399.92** |
-
-| **Net pay** | **$684.02** | **$2,736.08** |
-|---|---|---|
+| **Gross pay** |  |  | **$784.00** | **$3,136.00** |
+| **Taxes** |  |  |  |  |
+| Federal income tax |  |  | $16.48 | $65.92 |
+| Social Security |  |  | $48.61 | $194.44 |
+| Medicare |  |  | $11.37 | $45.48 |
+| State income tax |  |  | $23.52 | $94.08 |
+| **Total deductions** |  |  | **$99.98** | **$399.92** |
+| **Net pay** |  |  | **$684.02** | **$2,736.08** |
 
 **Clue Box**
 
@@ -68,15 +65,19 @@ Name: ______________________________ Partner: ______________________________ Per
 4. Social Security: $784.00 × 0.062 = ______________ Does it match? ______
 5. Medicare: $784.00 × 0.0145 = ______________ Does it match? ______
 6. State tax: $784.00 × 0.03 = ______________ Does it match? ______
-7. Add all four deductions: ______________ Does it match "Total deductions"? ______
+7. Add all four deductions:\
+   ______________ Does it match "Total deductions"? ______
 8. Gross pay − total deductions = ______________ Does it match net pay? ______
 
 **Part 3: Read the year-to-date column**
 
 9. How much has Riley earned (gross) so far this year? ______________
-10. This is Riley's fourth paycheck. Divide YTD gross pay by 4: ______________ What do you notice? ______________________
-11. How much Social Security has Riley paid so far this year? ______________
-12. What percent of gross pay does Riley take home? (Net ÷ Gross × 100) ______________%
+10. This is Riley's fourth paycheck. Divide YTD gross pay by 4:\
+   ______________ What do you notice? ______________________
+11. How much Social Security has Riley paid so far this year?\
+   ______________
+12. What percent of gross pay does Riley take home? (Net ÷ Gross × 100)\
+   ______________%
 
 **Part 4: Case closed**
 

@@ -29,10 +29,13 @@ Choose **one** job offer. Circle it.
 | Paid | Every two weeks | Every two weeks | Every two weeks |
 | Extras | Free pool pass | Paid training for certification | $2,000 signing bonus, paid in October |
 
-1. Why did you choose this job? ______________________________________________
+1. Why did you choose this job?\
+   ______________________________________________
 2. How many hours will you work in one two-week pay period? ________ (Offer C: skip this question.)
-3. Gross pay for one two-week pay period: ______________ Show your math: ______________________
-4. How much will you earn in a year from regular pay (not counting any bonus)? ______________ (Offer A: only the 12 summer weeks.)
+3. Gross pay for one two-week pay period:\
+   ______________ Show your math: ______________________
+4. How much will you earn in a year from regular pay (not counting any bonus)?\
+   ______________ (Offer A: only the 12 summer weeks.)
 
 # Part 2: Your First Pay Stub (Day 2)
 
@@ -55,14 +58,16 @@ Fill in your first pay stub. Your employer has already figured out your federal 
 | **Net pay** | Gross − total deductions | |
 
 5. What percent of your gross pay do you take home? (Net ÷ Gross × 100) ________%
-6. Which deduction is the biggest? Why do you think so? ______________________________________________
+6. Which deduction is the biggest? Why do you think so?\
+   ______________________________________________
 
 # Part 3: Your Hiring Paperwork (Day 3)
 
 Complete a Form W-4 for your new job. Use the official form from **irs.gov/w4** or the W-4 Practice Worksheet. You are single, have no children, and this is your only job.
 
 7. Which steps did you fill out? ______________________
-8. Your friend works this job **and** a second job on weekends. What should your friend do differently on their W-4? ______________________________________________
+8. Your friend works this job **and** a second job on weekends. What should your friend do differently on their W-4?\
+   ______________________________________________
 
 # Part 4: Tax Time (Day 4)
 
@@ -96,8 +101,11 @@ It's January. Your employer sent your W-2. Find your W-2 below.
 
 # Part 5: Reflection (Day 5)
 
-11. Compare with a classmate who chose a different job. Who got a bigger refund? Why? ______________________________________________
-12. Before this project, how much did you think you'd take home from a job? How did your thinking change? ______________________________________________
-13. Name one thing you'll do differently when you get your first real paycheck. ______________________________________________
+11. Compare with a classmate who chose a different job. Who got a bigger refund? Why?\
+   ______________________________________________
+12. Before this project, how much did you think you'd take home from a job? How did your thinking change?\
+   ______________________________________________
+13. Name one thing you'll do differently when you get your first real paycheck.\
+   ______________________________________________
 
 © 2026 Second Mission. Licensed for one teacher's classroom use.
