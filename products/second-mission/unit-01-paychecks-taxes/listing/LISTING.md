@@ -87,7 +87,7 @@ This lesson is the sub plan from the complete Paychecks & Taxes unit (slides, gu
 
 # Decisions for the owner before listing
 
-1. **Annual updates:** the teacher guide promises a free update each December for buyers. Keep that promise? (Recommended: yes. It's a selling point and gives a reason to promote the unit every year.)
-2. **How files are delivered:** TpT buyers need their own copies of the Google files. Recommended: upload a PDF with "make a copy" links to each Google file, plus Word and PowerPoint versions for teachers who don't use Google. I'll make these when you're ready to list.
+1. **Annual updates:** APPROVED (2026-11-29). Buyers get a free tax-year update each December.
+2. **How files are delivered:** APPROVED (2026-11-29). A PDF with "make a copy" links to each Google file, plus Word and PowerPoint versions. Build these when the owner is ready to list.
 3. **About-the-author line:** APPROVED by the owner (2026-11-28). The owner may add their name later; hold that until the district policy check is done, then use the exact wording the owner chooses.
 4. **Check before posting:** TpT's title length limit and category names. Both titles are under 80 characters.
