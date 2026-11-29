@@ -59,8 +59,8 @@ Students compare three real-format offers (a student card, a secured card and a 
 
 ## Status
 
-- [ ] Owner OKs this outline
-- [ ] AI drafts all components
+- [x] Owner OKs this outline (2026-11-29)
+- [x] AI drafts all components (2026-11-29)
 - [ ] Owner reviews
 - [ ] Covers, preview images and listing copy
 - [ ] Listed on TpT

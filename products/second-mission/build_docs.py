@@ -47,10 +47,12 @@ PAGE_WIDTH_TWIPS = 9360  # 6.5 inches of text width
 def size_columns(table) -> None:
     """Give each column a width in proportion to its longest text (capped), so labels don't wrap."""
     ncol = len(table.columns)
-    longest = [9] * ncol
+    longest = [12] * ncol
     for row in table.rows:
         for c, cell in enumerate(row.cells[:ncol]):
-            longest[c] = max(longest[c], min(len(cell.text), 45))
+            words = cell.text.split()
+            longest_word = max((len(w) for w in words), default=0)
+            longest[c] = max(longest[c], min(len(cell.text), 28), longest_word + 5)
     total = sum(longest)
     widths = [int(PAGE_WIDTH_TWIPS * n / total) for n in longest]
     grid = table._tbl.tblGrid

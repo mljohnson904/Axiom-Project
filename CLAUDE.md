@@ -62,7 +62,7 @@ Owner's open to-dos (ask about these early, then drop the subject once each one 
 
 ## Your next task
 
-Unit 1 is approved by the owner (layout and content; the military LES is now an optional extension). Listing drafts are done: `products/second-mission/unit-01-paychecks-taxes/listing/` and Drive folder Unit 1 / Listing Drafts. They wait on the owner's answers to the decisions at the end of LISTING.md and on the TpT account. When the owner is ready to list, build the delivery files (PDF with "make a copy" links, plus Word and PowerPoint versions). Next build: Unit 2, Credit & Credit Scores.
+Unit 1 is approved by the owner (layout and content; the military LES is now an optional extension). Listing drafts are done: `products/second-mission/unit-01-paychecks-taxes/listing/` and Drive folder Unit 1 / Listing Drafts. They wait on the owner's answers to the decisions at the end of LISTING.md and on the TpT account. When the owner is ready to list, build the delivery files (PDF with "make a copy" links, plus Word and PowerPoint versions). Unit 2 (Credit & Credit Scores) is drafted (2026-11-29) and waiting on the owner's review (`products/second-mission/unit-02-credit/REVIEW-CHECKLIST.md`); Drive folder Second Mission / Unit 2 - Credit & Credit Scores. After approval: Unit 2 cover, previews and listing copy, then Unit 3, Investing Basics. Build Word files with `python3 products/second-mission/build_docs.py <unit>/source <out>` and upload them to Drive by file reference.
 
 ### Done: original Unit 1 brief
 
