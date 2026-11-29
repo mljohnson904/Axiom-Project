@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Unit 4 listing images</title>
+<style>
+  :root {
+    --navy: #1f3a5f;
+    --navy-2: #2c4f7c;
+    --gold: #e0a526;
+    --cream: #faf6ee;
+    --ink: #1d2433;
+    --muted: #5b6475;
+    --line: #d7dce4;
+    --green: #2f7d4f;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Inter", sans-serif; background: #888; color: var(--ink); }
+  .img { width: 750px; height: 750px; position: relative; overflow: hidden; background: var(--cream); margin: 20px; }
+  .band { background: var(--navy); color: #fff; }
+  .brand { font-weight: 800; letter-spacing: 0.14em; font-size: 15px; text-transform: uppercase; }
+  .brand span { color: var(--gold); }
+  .pill { display: inline-block; border-radius: 999px; padding: 7px 16px; font-weight: 700; font-size: 16px; }
+  .gold-pill { background: var(--gold); color: var(--navy); }
+  .ghost-pill { border: 2px solid rgba(255,255,255,0.55); color: #fff; }
+  h1 { font-weight: 900; line-height: 0.95; letter-spacing: -0.02em; }
+  table.stub { width: 100%; border-collapse: collapse; font-size: 15px; }
+  table.stub th, table.stub td { border: 1px solid var(--line); padding: 6px 10px; }
+  table.stub th { background: #e8eef4; text-align: left; font-weight: 700; }
+  table.stub td.n, table.stub th.n { text-align: right; font-variant-numeric: tabular-nums; }
+  table.stub tr.sec td { font-weight: 700; background: #f4f6f9; }
+  table.stub tr.tot td { font-weight: 800; }
+  .footer { position: absolute; left: 0; right: 0; bottom: 0; height: 58px; display: flex; align-items: center; justify-content: space-between; padding: 0 36px; }
+  .footer .small { font-size: 14px; font-weight: 600; opacity: 0.9; }
+</style>
+</head>
+<body>
+
+<!-- 1. Cover -->
+<div class="img" id="cover">
+  <div class="band" style="height: 470px; padding: 44px 48px;">
+    <div class="brand">Second <span>Mission</span> · Personal Finance</div>
+    <div style="margin-top: 34px; font-size: 22px; font-weight: 700; color: var(--gold);">HIGH SCHOOL · GRADES 9–12</div>
+    <h1 style="font-size: 78px; margin-top: 12px;">Budgeting &amp;<br>Spending Plans</h1>
+    <div style="margin-top: 22px; font-size: 26px; font-weight: 600; opacity: 0.95;">Complete 5-day unit · No prep</div>
+    <div style="margin-top: 26px; display: flex; gap: 10px; flex-wrap: wrap;">
+      <span class="pill gold-pill">50/30/20 + zero-based</span>
+      <span class="pill ghost-pill">Google Slides &amp; Docs</span>
+    </div>
+  </div>
+  <div style="padding: 34px 48px; display: grid; grid-template-columns: 1fr 1fr; gap: 12px 24px; font-size: 20px; font-weight: 600;">
+    <div>✓ 39 ready-to-teach slides</div>
+    <div>✓ Guided notes, 2 versions</div>
+    <div>✓ Real-format bank statement</div>
+    <div>✓ "First Paycheck Budget"</div>
+    <div>✓ Quiz, 2 versions + keys</div>
+    <div>✓ No-prep sub plan</div>
+    <div>✓ Daily warm-ups &amp; exit tickets</div>
+    <div>✓ Step-by-step teacher guide</div>
+  </div>
+  <div class="footer band"><span class="brand">Second <span>Mission</span></span><span class="small">Made by a veteran who teaches personal finance</span></div>
+</div>
+
+<!-- 2. What's inside -->
+<div class="img" id="inside">
+  <div class="band" style="padding: 30px 48px 26px;">
+    <div class="brand">Budgeting · What's inside</div>
+    <h1 style="font-size: 44px; margin-top: 10px;">Everything for five days</h1>
+  </div>
+  <div style="padding: 22px 48px; display: grid; grid-template-columns: 1fr 1fr; gap: 12px;">
+    <div style="background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;"><div style="font-weight:800;font-size:19px;color:var(--navy)">Teacher guide</div><div style="font-size:15px;color:var(--muted);margin-top:3px">Pacing, every answer key, and "never taught budgeting?" background notes</div></div>
+    <div style="background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;"><div style="font-weight:800;font-size:19px;color:var(--navy)">Slides, Days 1–5</div><div style="font-size:15px;color:var(--muted);margin-top:3px">39 editable Google Slides with warm-ups, discussion prompts and exit tickets</div></div>
+    <div style="background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;"><div style="font-weight:800;font-size:19px;color:var(--navy)">Guided notes</div><div style="font-size:15px;color:var(--muted);margin-top:3px">Standard version plus a modified version with word banks and worked examples</div></div>
+    <div style="background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;"><div style="font-weight:800;font-size:19px;color:var(--navy)">Practice forms</div><div style="font-size:15px;color:var(--muted);margin-top:3px">Needs vs. wants sort, a month of bank transactions, 50/30/20 and the housing guideline</div></div>
+    <div style="background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;"><div style="font-weight:800;font-size:19px;color:var(--navy)">"First Paycheck Budget"</div><div style="font-size:15px;color:var(--muted);margin-top:3px">Career cards, real trade-offs, and a "life happens" card to rebalance</div></div>
+    <div style="background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;"><div style="font-weight:800;font-size:19px;color:var(--navy)">Quiz, two versions</div><div style="font-size:15px;color:var(--muted);margin-top:3px">20 questions each, with answer keys showing the work</div></div>
+    <div style="background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;"><div style="font-weight:800;font-size:19px;color:var(--navy)">No-prep sub plan</div><div style="font-size:15px;color:var(--muted);margin-top:3px">"Where Did the Money Go?": find the leaks in a teen's month</div></div>
+    <div style="background:#fff;border:2px solid var(--gold);border-radius:12px;padding:12px 16px;"><div style="font-weight:800;font-size:19px;color:var(--navy)">Bonus: military budgets</div><div style="font-size:15px;color:var(--muted);margin-top:3px">Optional extension: barracks vs. off base</div></div>
+  </div>
+  <div class="footer band"><span class="brand">Second <span>Mission</span></span><span class="small">Every fact sourced in the teacher guide</span></div>
+</div>
+
+<!-- 3. Casey's month -->
+<div class="img" id="casey">
+  <div class="band" style="padding: 34px 48px 30px;">
+    <div class="brand">Budgeting · Day 2–3</div>
+    <h1 style="font-size: 50px; margin-top: 12px;">Where did Casey's<br>$2,670 go?</h1>
+  </div>
+  <div style="padding: 30px 48px 0;">
+    <div style="font-size: 20px; font-weight: 600; margin-bottom: 16px;">Students sort a real-format month of bank transactions:</div>
+    <table class="stub" style="font-size: 18px;">
+      <tr><th>Category</th><th class="n">Spent</th><th class="n">Share of take-home</th><th class="n">50/30/20 says</th></tr>
+      <tr><td>Needs</td><td class="n">$2,090</td><td class="n" style="font-weight:800;color:#b3261e">78%</td><td class="n">50%</td></tr>
+      <tr><td>Wants</td><td class="n">$367</td><td class="n">14%</td><td class="n">30%</td></tr>
+      <tr><td>Savings</td><td class="n">$100</td><td class="n" style="font-weight:800;color:#b3261e">4%</td><td class="n">20%</td></tr>
+    </table>
+    <div style="margin-top: 24px; font-size: 20px; font-weight: 700; color: var(--navy);">The rule of thumb breaks. Students figure out why, and what Casey could change.</div>
+    <div style="margin-top: 18px; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; font-size: 16px;">
+      <div style="background:#fff;border-left:5px solid var(--gold);padding:12px 14px;"><b>The 30% housing guideline</b><br><span style="color:var(--muted)">And what HUD calls "cost burdened"</span></div>
+      <div style="background:#fff;border-left:5px solid var(--gold);padding:12px 14px;"><b>Small purchases add up</b><br><span style="color:var(--muted)">$6.50 coffee, 8 times a month = $624 a year</span></div>
+    </div>
+  </div>
+  <div class="footer band"><span class="brand">Second <span>Mission</span></span><span class="small">Answer keys show every calculation</span></div>
+</div>
+
+<!-- 4. Project -->
+<div class="img" id="project">
+  <div class="band" style="padding: 34px 48px 30px;">
+    <div class="brand">Budgeting · Project</div>
+    <h1 style="font-size: 54px; margin-top: 12px;">"First Paycheck Budget"</h1>
+    <div style="font-size: 20px; margin-top: 10px; opacity: 0.95;">Draw a career. Choose a life. Make every dollar count.</div>
+  </div>
+  <div style="padding: 28px 48px 0; display: flex; flex-direction: column; gap: 12px;">
+    <div style="display:flex;align-items:center;gap:16px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px;"><div style="flex:none;width:46px;height:46px;border-radius:50%;background:var(--navy);color:#fff;font-weight:800;font-size:20px;display:flex;align-items:center;justify-content:center;">1</div><div><b style="font-size:20px">Draw a career card</b><div style="color:var(--muted);font-size:16px">Pharmacy tech, office assistant, electrician apprentice, or teacher and coach</div></div></div>
+    <div style="display:flex;align-items:center;gap:16px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px;"><div style="flex:none;width:46px;height:46px;border-radius:50%;background:var(--navy);color:#fff;font-weight:800;font-size:20px;display:flex;align-items:center;justify-content:center;">2</div><div><b style="font-size:20px">Choose housing, a ride and a phone</b><div style="color:var(--muted);font-size:16px">Room, studio or one-bedroom; bus, car or bike</div></div></div>
+    <div style="display:flex;align-items:center;gap:16px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px;"><div style="flex:none;width:46px;height:46px;border-radius:50%;background:var(--navy);color:#fff;font-weight:800;font-size:20px;display:flex;align-items:center;justify-content:center;">3</div><div><b style="font-size:20px">Build a zero-based budget</b><div style="color:var(--muted);font-size:16px">Every dollar gets a job, starting with savings</div></div></div>
+    <div style="display:flex;align-items:center;gap:16px;background:#fff;border:2px solid var(--gold);border-radius:12px;padding:14px 18px;"><div style="flex:none;width:46px;height:46px;border-radius:50%;background:var(--gold);color:var(--navy);font-weight:800;font-size:20px;display:flex;align-items:center;justify-content:center;">4</div><div><b style="font-size:20px">Life happens</b><div style="color:var(--muted);font-size:16px">A $600 car repair, cut hours, a raise... rebalance and keep it at $0</div></div></div>
+  </div>
+  <div class="footer band"><span class="brand">Second <span>Mission</span></span><span class="small">Point breakdown and teacher checklist included</span></div>
+</div>
+
+</body>
+</html>

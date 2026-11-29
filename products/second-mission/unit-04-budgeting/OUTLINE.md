@@ -63,6 +63,6 @@ The Day 1 "Needs vs. Wants" sort could be a second free product. Recommendation:
 
 - [x] Owner OKs this outline (2026-11-29)
 - [x] AI drafts all components (2026-11-29)
-- [ ] Owner reviews
-- [ ] Covers, preview images and listing copy
+- [x] Owner reviews (approved 2026-11-29)
+- [x] Covers, preview images and listing copy
 - [ ] Listed on TpT
