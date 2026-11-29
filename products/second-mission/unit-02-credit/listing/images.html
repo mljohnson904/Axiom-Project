@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Unit 2 listing images</title>
+<style>
+  :root {
+    --navy: #1f3a5f;
+    --navy-2: #2c4f7c;
+    --gold: #e0a526;
+    --cream: #faf6ee;
+    --ink: #1d2433;
+    --muted: #5b6475;
+    --line: #d7dce4;
+    --green: #2f7d4f;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Inter", sans-serif; background: #888; color: var(--ink); }
+  .img { width: 750px; height: 750px; position: relative; overflow: hidden; background: var(--cream); margin: 20px; }
+  .band { background: var(--navy); color: #fff; }
+  .brand { font-weight: 800; letter-spacing: 0.14em; font-size: 15px; text-transform: uppercase; }
+  .brand span { color: var(--gold); }
+  .pill { display: inline-block; border-radius: 999px; padding: 7px 16px; font-weight: 700; font-size: 16px; }
+  .gold-pill { background: var(--gold); color: var(--navy); }
+  .ghost-pill { border: 2px solid rgba(255,255,255,0.55); color: #fff; }
+  h1 { font-weight: 900; line-height: 0.95; letter-spacing: -0.02em; }
+  table.stub { width: 100%; border-collapse: collapse; font-size: 15px; }
+  table.stub th, table.stub td { border: 1px solid var(--line); padding: 6px 10px; }
+  table.stub th { background: #e8eef4; text-align: left; font-weight: 700; }
+  table.stub td.n, table.stub th.n { text-align: right; font-variant-numeric: tabular-nums; }
+  table.stub tr.sec td { font-weight: 700; background: #f4f6f9; }
+  table.stub tr.tot td { font-weight: 800; }
+  .footer { position: absolute; left: 0; right: 0; bottom: 0; height: 58px; display: flex; align-items: center; justify-content: space-between; padding: 0 36px; }
+  .footer .small { font-size: 14px; font-weight: 600; opacity: 0.9; }
+</style>
+</head>
+<body>
+
+<!-- 1. Cover -->
+<div class="img" id="cover">
+  <div class="band" style="height: 470px; padding: 44px 48px;">
+    <div class="brand">Second <span>Mission</span> · Personal Finance</div>
+    <div style="margin-top: 34px; font-size: 22px; font-weight: 700; color: var(--gold);">HIGH SCHOOL · GRADES 9–12</div>
+    <h1 style="font-size: 92px; margin-top: 12px;">Credit &amp;<br>Credit Scores</h1>
+    <div style="margin-top: 22px; font-size: 26px; font-weight: 600; opacity: 0.95;">Complete 5-day unit · No prep</div>
+    <div style="margin-top: 26px; display: flex; gap: 10px; flex-wrap: wrap;">
+      <span class="pill gold-pill">Facts checked with CFPB &amp; FTC</span>
+      <span class="pill ghost-pill">Google Slides &amp; Docs</span>
+    </div>
+  </div>
+  <div style="padding: 34px 48px; display: grid; grid-template-columns: 1fr 1fr; gap: 12px 24px; font-size: 20px; font-weight: 600;">
+    <div>✓ 49 ready-to-teach slides</div>
+    <div>✓ Guided notes, 2 versions</div>
+    <div>✓ Credit report practice</div>
+    <div>✓ "First Credit Card" project</div>
+    <div>✓ Quiz, 2 versions + keys</div>
+    <div>✓ No-prep sub plan</div>
+    <div>✓ Daily warm-ups &amp; exit tickets</div>
+    <div>✓ Step-by-step teacher guide</div>
+  </div>
+  <div class="footer band"><span class="brand">Second <span>Mission</span></span><span class="small">Made by a veteran who teaches personal finance</span></div>
+</div>
+
+<!-- 2. What's inside -->
+<div class="img" id="inside">
+  <div class="band" style="padding: 30px 48px 26px;">
+    <div class="brand">Credit &amp; Credit Scores · What's inside</div>
+    <h1 style="font-size: 44px; margin-top: 10px;">Everything for five days</h1>
+  </div>
+  <div style="padding: 22px 48px; display: grid; grid-template-columns: 1fr 1fr; gap: 12px;">
+    <div style="background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;"><div style="font-weight:800;font-size:19px;color:var(--navy)">Teacher guide</div><div style="font-size:15px;color:var(--muted);margin-top:3px">Pacing, every answer key, and "never taught credit?" background notes</div></div>
+    <div style="background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;"><div style="font-weight:800;font-size:19px;color:var(--navy)">Slides, Days 1–5</div><div style="font-size:15px;color:var(--muted);margin-top:3px">49 editable Google Slides with warm-ups, discussion prompts and exit tickets</div></div>
+    <div style="background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;"><div style="font-weight:800;font-size:19px;color:var(--navy)">Guided notes</div><div style="font-size:15px;color:var(--muted);margin-top:3px">Standard version plus a modified version with word banks and worked examples</div></div>
+    <div style="background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;"><div style="font-weight:800;font-size:19px;color:var(--navy)">Practice forms</div><div style="font-size:15px;color:var(--muted);margin-top:3px">A credit report with errors, score scenarios, a card disclosure and a monthly statement</div></div>
+    <div style="background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;"><div style="font-weight:800;font-size:19px;color:var(--navy)">"First Credit Card" project</div><div style="font-size:15px;color:var(--muted);margin-top:3px">Students compare three real-format offers and figure the true cost of each</div></div>
+    <div style="background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;"><div style="font-weight:800;font-size:19px;color:var(--navy)">Quiz, two versions</div><div style="font-size:15px;color:var(--muted);margin-top:3px">20 questions each, with answer keys showing the work</div></div>
+    <div style="background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;"><div style="font-weight:800;font-size:19px;color:var(--navy)">No-prep sub plan</div><div style="font-size:15px;color:var(--muted);margin-top:3px">"Credit Report Detective": find the errors and write the dispute</div></div>
+    <div style="background:#fff;border:2px solid var(--gold);border-radius:12px;padding:12px 16px;"><div style="font-weight:800;font-size:19px;color:var(--navy)">Bonus: military and credit</div><div style="font-size:15px;color:var(--muted);margin-top:3px">Optional extension on the SCRA and the Military Lending Act</div></div>
+  </div>
+  <div class="footer band"><span class="brand">Second <span>Mission</span></span><span class="small">Every fact sourced in the teacher guide</span></div>
+</div>
+
+<!-- 3. Minimum payment trap -->
+<div class="img" id="trap">
+  <div class="band" style="padding: 34px 48px 30px;">
+    <div class="brand">Credit &amp; Credit Scores · Day 4</div>
+    <h1 style="font-size: 50px; margin-top: 12px;">The minimum<br>payment trap</h1>
+  </div>
+  <div style="padding: 30px 48px 0;">
+    <div style="font-size: 20px; font-weight: 600; margin-bottom: 16px;">A $1,000 balance at 24% APR. How you pay changes everything:</div>
+    <table class="stub" style="font-size: 18px;">
+      <tr><th>If you pay each month...</th><th class="n">Time to pay off</th><th class="n">Interest paid</th></tr>
+      <tr><td>Only the minimum</td><td class="n">74 months</td><td class="n" style="font-weight:800;color:#b3261e">$880.10</td></tr>
+      <tr><td>$100</td><td class="n">12 months</td><td class="n">$127.04</td></tr>
+      <tr><td>The full balance by the due date</td><td class="n">1 month</td><td class="n" style="font-weight:800;color:var(--green)">$0</td></tr>
+    </table>
+    <div style="margin-top: 24px; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; font-size: 16px;">
+      <div style="background:#fff;border-left:5px solid var(--gold);padding:12px 14px;"><b>Read a real-format statement</b><br><span style="color:var(--muted)">Including the minimum payment warning every card statement must show</span></div>
+      <div style="background:#fff;border-left:5px solid var(--gold);padding:12px 14px;"><b>Decode a card disclosure</b><br><span style="color:var(--muted)">APR, penalty APR, grace period and fees</span></div>
+    </div>
+  </div>
+  <div class="footer band"><span class="brand">Second <span>Mission</span></span><span class="small">Answer keys show every calculation</span></div>
+</div>
+
+<!-- 4. Project -->
+<div class="img" id="project">
+  <div class="band" style="padding: 34px 48px 30px;">
+    <div class="brand">Credit &amp; Credit Scores · Project</div>
+    <h1 style="font-size: 54px; margin-top: 12px;">"First Credit Card"</h1>
+    <div style="font-size: 20px; margin-top: 10px; opacity: 0.95;">Three offers. One $450 purchase. Which card really costs less?</div>
+  </div>
+  <div style="padding: 28px 48px 0;">
+    <table class="stub" style="font-size: 18px;">
+      <tr><th>Offer</th><th class="n">APR</th><th class="n">Interest at $40/month</th></tr>
+      <tr><td>Student card</td><td class="n">19.99%</td><td class="n">$52.53</td></tr>
+      <tr><td>Secured card</td><td class="n">25.99%</td><td class="n">$71.36</td></tr>
+      <tr><td>Store card (10% off first purchase)</td><td class="n">31.99%</td><td class="n">?</td></tr>
+    </table>
+    <div style="margin-top: 22px; display: flex; flex-direction: column; gap: 10px; font-size: 18px;">
+      <div style="background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;"><b>The twist:</b> with the discount, the store card is cheaper for this one purchase. Is it still the best card?</div>
+      <div style="background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;">Students figure utilization, write a 12-month credit-building plan, and defend their choice.</div>
+    </div>
+  </div>
+  <div class="footer band"><span class="brand">Second <span>Mission</span></span><span class="small">Point breakdown and full answer key included</span></div>
+</div>
+
+</body>
+</html>
