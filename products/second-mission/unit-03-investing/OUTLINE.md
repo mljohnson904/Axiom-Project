@@ -63,8 +63,8 @@ Units 1–3 make a "Personal Finance Starter Bundle." Suggested price: about $30
 
 ## Status
 
-- [ ] Owner OKs this outline
-- [ ] AI drafts all components
+- [x] Owner OKs this outline (2026-11-29)
+- [x] AI drafts all components (2026-11-29)
 - [ ] Owner reviews
 - [ ] Covers, preview images and listing copy
 - [ ] Listed on TpT

@@ -111,7 +111,7 @@ def main(src: str, out: str) -> None:
         tmp = out_dir / (md_path.stem + '.tmp.md')
         tmp.write_text(md)
         docx_path = out_dir / (md_path.stem + '.docx')
-        subprocess.run(['pandoc', str(tmp), '-f', 'markdown', '-t', 'docx', '-o', str(docx_path)], check=True)
+        subprocess.run(['pandoc', str(tmp), '-f', 'markdown-tex_math_dollars', '-t', 'docx', '-o', str(docx_path)], check=True)
         tmp.unlink()
         border_tables(docx_path)
         print(docx_path)
