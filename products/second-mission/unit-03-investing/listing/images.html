@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Unit 3 and bundle listing images</title>
+<style>
+  :root {
+    --navy: #1f3a5f;
+    --navy-2: #2c4f7c;
+    --gold: #e0a526;
+    --cream: #faf6ee;
+    --ink: #1d2433;
+    --muted: #5b6475;
+    --line: #d7dce4;
+    --green: #2f7d4f;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Inter", sans-serif; background: #888; color: var(--ink); }
+  .img { width: 750px; height: 750px; position: relative; overflow: hidden; background: var(--cream); margin: 20px; }
+  .band { background: var(--navy); color: #fff; }
+  .brand { font-weight: 800; letter-spacing: 0.14em; font-size: 15px; text-transform: uppercase; }
+  .brand span { color: var(--gold); }
+  .pill { display: inline-block; border-radius: 999px; padding: 7px 16px; font-weight: 700; font-size: 16px; }
+  .gold-pill { background: var(--gold); color: var(--navy); }
+  .ghost-pill { border: 2px solid rgba(255,255,255,0.55); color: #fff; }
+  h1 { font-weight: 900; line-height: 0.95; letter-spacing: -0.02em; }
+  table.stub { width: 100%; border-collapse: collapse; font-size: 15px; }
+  table.stub th, table.stub td { border: 1px solid var(--line); padding: 6px 10px; }
+  table.stub th { background: #e8eef4; text-align: left; font-weight: 700; }
+  table.stub td.n, table.stub th.n { text-align: right; font-variant-numeric: tabular-nums; }
+  table.stub tr.sec td { font-weight: 700; background: #f4f6f9; }
+  table.stub tr.tot td { font-weight: 800; }
+  .footer { position: absolute; left: 0; right: 0; bottom: 0; height: 58px; display: flex; align-items: center; justify-content: space-between; padding: 0 36px; }
+  .footer .small { font-size: 14px; font-weight: 600; opacity: 0.9; }
+</style>
+</head>
+<body>
+
+<!-- 1. Cover -->
+<div class="img" id="cover">
+  <div class="band" style="height: 470px; padding: 44px 48px;">
+    <div class="brand">Second <span>Mission</span> · Personal Finance</div>
+    <div style="margin-top: 34px; font-size: 22px; font-weight: 700; color: var(--gold);">HIGH SCHOOL · GRADES 9–12</div>
+    <h1 style="font-size: 96px; margin-top: 12px;">Investing<br>Basics</h1>
+    <div style="margin-top: 22px; font-size: 26px; font-weight: 600; opacity: 0.95;">Complete 5-day unit · No prep</div>
+    <div style="margin-top: 26px; display: flex; gap: 10px; flex-wrap: wrap;">
+      <span class="pill gold-pill">2026 401(k) &amp; IRA limits</span>
+      <span class="pill ghost-pill">Google Slides &amp; Docs</span>
+    </div>
+  </div>
+  <div style="padding: 34px 48px; display: grid; grid-template-columns: 1fr 1fr; gap: 12px 24px; font-size: 20px; font-weight: 600;">
+    <div>✓ 43 ready-to-teach slides</div>
+    <div>✓ Guided notes, 2 versions</div>
+    <div>✓ Compound growth practice</div>
+    <div>✓ "My First Investing Plan"</div>
+    <div>✓ Quiz, 2 versions + keys</div>
+    <div>✓ No-prep sub plan</div>
+    <div>✓ Daily warm-ups &amp; exit tickets</div>
+    <div>✓ Step-by-step teacher guide</div>
+  </div>
+  <div class="footer band"><span class="brand">Second <span>Mission</span></span><span class="small">Made by a veteran who teaches personal finance</span></div>
+</div>
+
+<!-- 2. What's inside -->
+<div class="img" id="inside">
+  <div class="band" style="padding: 30px 48px 26px;">
+    <div class="brand">Investing Basics · What's inside</div>
+    <h1 style="font-size: 44px; margin-top: 10px;">Everything for five days</h1>
+  </div>
+  <div style="padding: 22px 48px; display: grid; grid-template-columns: 1fr 1fr; gap: 12px;">
+    <div style="background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;"><div style="font-weight:800;font-size:19px;color:var(--navy)">Teacher guide</div><div style="font-size:15px;color:var(--muted);margin-top:3px">Pacing, every answer key, and "never taught investing?" background notes</div></div>
+    <div style="background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;"><div style="font-weight:800;font-size:19px;color:var(--navy)">Slides, Days 1–5</div><div style="font-size:15px;color:var(--muted);margin-top:3px">43 editable Google Slides with warm-ups, discussion prompts and exit tickets</div></div>
+    <div style="background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;"><div style="font-weight:800;font-size:19px;color:var(--navy)">Guided notes</div><div style="font-size:15px;color:var(--muted);margin-top:3px">Standard version plus a modified version with word banks and worked examples</div></div>
+    <div style="background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;"><div style="font-weight:800;font-size:19px;color:var(--navy)">Practice forms</div><div style="font-size:15px;color:var(--muted);margin-top:3px">Risk ladder, compound growth, a fund fact sheet and a 401(k) match worksheet</div></div>
+    <div style="background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;"><div style="font-weight:800;font-size:19px;color:var(--navy)">"My First Investing Plan"</div><div style="font-size:15px;color:var(--muted);margin-top:3px">Students capture the match, estimate growth and write to their future self</div></div>
+    <div style="background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;"><div style="font-weight:800;font-size:19px;color:var(--navy)">Quiz, two versions</div><div style="font-size:15px;color:var(--muted);margin-top:3px">20 questions each, with answer keys showing the work</div></div>
+    <div style="background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;"><div style="font-weight:800;font-size:19px;color:var(--navy)">No-prep sub plan</div><div style="font-size:15px;color:var(--muted);margin-top:3px">"Fee Detective": what a "tiny" 1% fee costs over 30 years</div></div>
+    <div style="background:#fff;border:2px solid var(--gold);border-radius:12px;padding:12px 16px;"><div style="font-weight:800;font-size:19px;color:var(--navy)">Bonus: military retirement</div><div style="font-size:15px;color:var(--muted);margin-top:3px">Optional extension on the Thrift Savings Plan and its match</div></div>
+  </div>
+  <div class="footer band"><span class="brand">Second <span>Mission</span></span><span class="small">Every fact sourced in the teacher guide</span></div>
+</div>
+
+<!-- 3. Start early -->
+<div class="img" id="early">
+  <div class="band" style="padding: 34px 48px 30px;">
+    <div class="brand">Investing Basics · Day 2</div>
+    <h1 style="font-size: 50px; margin-top: 12px;">Start at 18<br>or start at 28?</h1>
+  </div>
+  <div style="padding: 30px 48px 0;">
+    <div style="font-size: 20px; font-weight: 600; margin-bottom: 16px;">$100 a month until age 67, at an example 6% return:</div>
+    <table class="stub" style="font-size: 18px;">
+      <tr><th></th><th class="n">Put in</th><th class="n">Value at 67</th></tr>
+      <tr><td>Alex starts at 18</td><td class="n">$58,800</td><td class="n" style="font-weight:800;color:var(--green)">$327,550</td></tr>
+      <tr><td>Blake starts at 28</td><td class="n">$46,800</td><td class="n" style="font-weight:800">$174,070</td></tr>
+    </table>
+    <div style="margin-top: 24px; font-size: 20px; font-weight: 700; color: var(--navy);">Ten extra years nearly doubled the result.</div>
+    <div style="margin-top: 18px; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; font-size: 16px;">
+      <div style="background:#fff;border-left:5px solid var(--gold);padding:12px 14px;"><b>The Rule of 72</b><br><span style="color:var(--muted)">How long until money doubles?</span></div>
+      <div style="background:#fff;border-left:5px solid var(--gold);padding:12px 14px;"><b>Honest numbers</b><br><span style="color:var(--muted)">Every growth example is labeled an example, not a prediction</span></div>
+    </div>
+  </div>
+  <div class="footer band"><span class="brand">Second <span>Mission</span></span><span class="small">Answer keys show every calculation</span></div>
+</div>
+
+<!-- 4. Fees -->
+<div class="img" id="fees">
+  <div class="band" style="padding: 34px 48px 30px;">
+    <div class="brand">Investing Basics · Sub plan</div>
+    <h1 style="font-size: 50px; margin-top: 12px;">"It's only<br>a 1% fee."</h1>
+  </div>
+  <div style="padding: 30px 48px 0;">
+    <div style="font-size: 20px; font-weight: 600; margin-bottom: 16px;">$10,000 invested for 30 years, same 6% example return before fees:</div>
+    <table class="stub" style="font-size: 18px;">
+      <tr><th>Fund</th><th class="n">Yearly fee</th><th class="n">After 30 years</th></tr>
+      <tr><td>Index fund</td><td class="n">0.05%</td><td class="n" style="font-weight:800;color:var(--green)">$56,627.69</td></tr>
+      <tr><td>Managed fund</td><td class="n">1.00%</td><td class="n" style="font-weight:800;color:#b3261e">$43,219.42</td></tr>
+    </table>
+    <div style="margin-top: 24px; font-size: 20px; font-weight: 700; color: var(--navy);">The "tiny" fee cost $13,408.27.</div>
+    <div style="margin-top: 18px; background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;font-size:17px;">"Fee Detective" is a complete no-prep sub plan: sub instructions, a student worksheet and an answer key.</div>
+  </div>
+  <div class="footer band"><span class="brand">Second <span>Mission</span></span><span class="small">Investing Basics unit</span></div>
+</div>
+
+<!-- 5. Bundle cover -->
+<div class="img" id="bundle">
+  <div class="band" style="padding: 44px 48px 40px;">
+    <div class="brand">Second <span>Mission</span> · Personal Finance</div>
+    <div style="margin-top: 30px;"><span class="pill gold-pill" style="font-size: 20px;">BUNDLE · 3 UNITS · 15 DAYS</span></div>
+    <h1 style="font-size: 68px; margin-top: 20px;">Personal Finance<br>Starter Bundle</h1>
+    <div style="margin-top: 20px; font-size: 24px; font-weight: 600; opacity: 0.95;">High school · Grades 9–12 · No prep</div>
+  </div>
+  <div style="padding: 28px 48px 0; display: flex; flex-direction: column; gap: 12px;">
+    <div style="display:flex;align-items:center;gap:16px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px;"><div style="flex:none;width:46px;height:46px;border-radius:50%;background:var(--navy);color:#fff;font-weight:800;font-size:20px;display:flex;align-items:center;justify-content:center;">1</div><div><b style="font-size:21px">Paychecks &amp; Taxes</b><div style="color:var(--muted);font-size:16px">Pay stubs, W-4, W-2 and a simple 1040 (tax year 2026)</div></div></div>
+    <div style="display:flex;align-items:center;gap:16px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px;"><div style="flex:none;width:46px;height:46px;border-radius:50%;background:var(--navy);color:#fff;font-weight:800;font-size:20px;display:flex;align-items:center;justify-content:center;">2</div><div><b style="font-size:21px">Credit &amp; Credit Scores</b><div style="color:var(--muted);font-size:16px">Credit reports, FICO, credit cards and the minimum payment trap</div></div></div>
+    <div style="display:flex;align-items:center;gap:16px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px;"><div style="flex:none;width:46px;height:46px;border-radius:50%;background:var(--navy);color:#fff;font-weight:800;font-size:20px;display:flex;align-items:center;justify-content:center;">3</div><div><b style="font-size:21px">Investing Basics</b><div style="color:var(--muted);font-size:16px">Compound growth, index funds, fees, 401(k) and IRA</div></div></div>
+  </div>
+  <div class="footer band"><span class="brand">Second <span>Mission</span></span><span class="small">Teacher guides, slides, notes, projects, quizzes, sub plans</span></div>
+</div>
+
+</body>
+</html>
