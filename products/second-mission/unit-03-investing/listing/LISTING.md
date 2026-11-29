@@ -84,4 +84,4 @@ Free yearly updates are included for every unit in the bundle.
 
 # Decision for the owner
 
-**Bundle price:** $30 recommended. It's a clear saving over $36 without cheapening the units. TpT bundles can only include products that are already listed, so the bundle goes up after all three units.
+**Bundle price:** APPROVED by the owner at $30 (2026-11-29). It's a clear saving over $36 without cheapening the units. TpT bundles can only include products that are already listed, so the bundle goes up after all three units.
